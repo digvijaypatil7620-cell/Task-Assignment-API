@@ -1,0 +1,407 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\data\\nhibernateconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\data\\nhibernateconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\nhibernate\\employeemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\nhibernate\\employeemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\nhibernate\\nhibernatehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\nhibernate\\nhibernatehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\controllers\\nhibernateemployeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\controllers\\nhibernateemployeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\nhibernate\\nhibernate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\nhibernate\\nhibernate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\studentmanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\studentmanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\repository\\dapperemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\repository\\dapperemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\nhibernate\\departmentmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\nhibernate\\departmentmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\repository\\nhibernateemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\repository\\nhibernateemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\controllers\\dapperemployeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\controllers\\dapperemployeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\dtos\\dapperemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dtos\\dapperemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\dtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\admin\\studentmanagment\\api\\studentmanagementapi\\studentmanagementapi\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Migrations\\20260810124213_AddDepartmentRelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentManagementAPI\\Migrations\\20260810124213_AddDepartmentRelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Migrations\\20260810123223_AddDepartmentRelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentManagementAPI\\Migrations\\20260810123223_AddDepartmentRelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NHibernateConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Data\\NHibernateConfig.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Data\\NHibernateConfig.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Data\\NHibernateConfig.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Data\\NHibernateConfig.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T08:35:01.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeMapping.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\NHibernate\\EmployeeMapping.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\NHibernate\\EmployeeMapping.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\NHibernate\\EmployeeMapping.cs",
+              "RelativeToolTip": "StudentManagementAPI\\NHibernate\\EmployeeMapping.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T07:12:51.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NHibernateHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\NHibernate\\NHibernateHelper.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\NHibernate\\NHibernateHelper.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\NHibernate\\NHibernateHelper.cs",
+              "RelativeToolTip": "StudentManagementAPI\\NHibernate\\NHibernateHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T06:23:00.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NHibernate.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\NHibernate\\NHibernate.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\NHibernate\\NHibernate.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\NHibernate\\NHibernate.cs",
+              "RelativeToolTip": "StudentManagementAPI\\NHibernate\\NHibernate.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswCgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:43:46.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Program.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswCMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T05:08:59.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NHibernateEmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Controllers\\NHibernateEmployeeController.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Controllers\\NHibernateEmployeeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Controllers\\NHibernateEmployeeController.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Controllers\\NHibernateEmployeeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAzwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:48:11.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DepartmentMap.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\NHibernate\\DepartmentMap.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\NHibernate\\DepartmentMap.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\NHibernate\\DepartmentMap.cs",
+              "RelativeToolTip": "StudentManagementAPI\\NHibernate\\DepartmentMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:52:53.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\appsettings.json",
+              "RelativeToolTip": "StudentManagementAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-07T05:04:53.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DapperEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Repository\\DapperEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Repository\\DapperEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Repository\\DapperEmployeeRepository.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Repository\\DapperEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T06:30:12.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Models\\Department.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T09:35:28.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentManagementAPI",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\StudentManagementAPI.csproj",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\StudentManagementAPI.csproj",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\StudentManagementAPI.csproj",
+              "RelativeToolTip": "StudentManagementAPI\\StudentManagementAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-11T17:43:10.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NHibernateEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Repository\\NHibernateEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Repository\\NHibernateEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Repository\\NHibernateEmployeeRepository.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Repository\\NHibernateEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T17:41:12.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DapperEmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Controllers\\DapperEmployeeController.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Controllers\\DapperEmployeeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Controllers\\DapperEmployeeController.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Controllers\\DapperEmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T06:46:03.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DapperEmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\DTOs\\DapperEmployeeDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\DTOs\\DapperEmployeeDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\DTOs\\DapperEmployeeDto.cs",
+              "RelativeToolTip": "StudentManagementAPI\\DTOs\\DapperEmployeeDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T06:28:23.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Interfaces\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T06:01:16.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Repository\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Repository\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Repository\\EmployeeRepository.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Repository\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAGkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T06:06:27.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAE4BAAAAAAAAAAAswG0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T06:34:53.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DepartmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\DTOs\\DepartmentDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\DTOs\\DepartmentDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\DTOs\\DepartmentDto.cs",
+              "RelativeToolTip": "StudentManagementAPI\\DTOs\\DepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T09:54:28.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Models\\Employee.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Models\\Employee.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T05:31:31.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\DTOs\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\DTOs\\EmployeeDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\DTOs\\EmployeeDto.cs",
+              "RelativeToolTip": "StudentManagementAPI\\DTOs\\EmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T15:47:16.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260810124213_AddDepartmentRelationship.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Migrations\\20260810124213_AddDepartmentRelationship.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Migrations\\20260810124213_AddDepartmentRelationship.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Migrations\\20260810124213_AddDepartmentRelationship.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Migrations\\20260810124213_AddDepartmentRelationship.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T12:42:14.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260810123223_AddDepartmentRelationship.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Migrations\\20260810123223_AddDepartmentRelationship.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Migrations\\20260810123223_AddDepartmentRelationship.cs",
+              "ToolTip": "C:\\Users\\Admin\\StudentManagment\\API\\StudentManagementAPI\\StudentManagementAPI\\Migrations\\20260810123223_AddDepartmentRelationship.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Migrations\\20260810123223_AddDepartmentRelationship.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T12:32:24.614Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
